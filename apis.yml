@@ -1,0 +1,29 @@
+aid: qbxchain-org
+name: QBX Chain
+description: 'QBX Chain is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/qbxchain-org/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://qbxchain.org/
+- type: Documentation
+  url: https://docs.qbxchain.org/api
+x-submission-notes: 'Test network, read-only, coin has no monetary value: say testnet plainly. OWNER ASKS:
+  credit only QBX Chain, never publish the sender name, address or correspondence'
+x-submission-probe: root 200; https://docs.qbxchain.org/openapi.json 200 OpenAPI 3.1 (3 paths); chain.json
+  and history.json 200 keyless
